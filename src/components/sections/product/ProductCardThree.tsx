@@ -23,6 +23,7 @@ type ProductCard = Product & {
     onQuantityChange?: (quantity: number) => void;
     initialQuantity?: number;
     priceButtonProps?: Partial<ButtonPropsForVariant<CTAButtonVariant>>;
+    ingredients?: string; // Added for flip card back
 };
 
 interface ProductCardThreeProps {
@@ -62,7 +63,6 @@ interface ProductCardThreeProps {
     textBoxButtonTextClassName?: string;
 }
 
-
 interface ProductCardItemProps {
     product: ProductCard;
     shouldUseLightText: boolean;
@@ -73,6 +73,26 @@ interface ProductCardItemProps {
     cardNameClassName?: string;
     quantityControlsClassName?: string;
 }
+
+// Helper function to generate ingredients based on product name
+const getIngredients = (productName: string): string => {
+    switch (productName) {
+        case "Artisan Sourdough":
+            return "Organic Wheat Flour, Water, Sourdough Starter (Flour, Water), Sea Salt.";
+        case "French Croissant":
+            return "Wheat Flour, Butter (Milk), Water, Sugar, Yeast, Salt, Milk Powder, Egg (for wash).";
+        case "Chocolate Fudge Cake":
+            return "Sugar, Wheat Flour, Cocoa Powder, Eggs, Butter (Milk), Milk, Baking Soda, Vanilla Extract, Salt, Dark Chocolate, Cream.";
+        case "Blueberry Muffin":
+            return "Wheat Flour, Blueberries, Sugar, Eggs, Milk, Vegetable Oil, Baking Powder, Vanilla Extract, Salt.";
+        case "Almond Biscotti":
+            return "Wheat Flour, Sugar, Almonds, Eggs, Butter (Milk), Baking Powder, Vanilla Extract, Almond Extract.";
+        case "Apple Pie":
+            return "Apples, Wheat Flour, Butter (Milk), Sugar, Cinnamon, Nutmeg, Lemon Juice, Salt, Water.";
+        default:
+            return "Flour, Sugar, Eggs, Butter, Milk, Baking Powder, Vanilla Extract, Salt.";
+    }
+};
 
 const ProductCardItem = memo(({
     product,
@@ -86,6 +106,7 @@ const ProductCardItem = memo(({
 }: ProductCardItemProps) => {
     const theme = useTheme();
     const [quantity, setQuantity] = useState(product.initialQuantity || 1);
+    const [isFlipped, setIsFlipped] = useState(false); // State for card flip
 
     const handleIncrement = useCallback((e: React.MouseEvent) => {
         e.stopPropagation();
@@ -111,53 +132,72 @@ const ProductCardItem = memo(({
         }
     }, [isFromApi, onBuyClick, product, quantity]);
 
+    const currentIngredients = product.ingredients || getIngredients(product.name);
+
     return (
         <article
-            className={cls("card group relative h-full flex flex-col gap-4 cursor-pointer p-4 rounded-theme-capped", cardClassName)}
-            onClick={handleClick}
+            className={cls("card group relative h-full rounded-theme-capped [perspective:1000px] overflow-hidden", cardClassName)}
+            onMouseEnter={() => setIsFlipped(true)}
+            onMouseLeave={() => setIsFlipped(false)}
+            onClick={handleClick} // Keep click functionality
             role="article"
             aria-label={`${product.name} - ${product.price}`}
         >
-            <ProductImage
-                imageSrc={product.imageSrc}
-                imageAlt={product.imageAlt || product.name}
-                isFavorited={product.isFavorited}
-                onFavoriteToggle={product.onFavorite}
-                imageClassName={imageClassName}
-            />
-
-            <div className="relative z-1 flex flex-col gap-3">
-                <h3 className={cls("text-xl font-medium leading-[1.15] truncate", shouldUseLightText ? "text-background" : "text-foreground", cardNameClassName)}>
-                    {product.name}
-                </h3>
-
-                <div className="flex items-center justify-between gap-4">
-                    <div className={cls("flex items-center gap-2", quantityControlsClassName)}>
-                        <QuantityButton
-                            onClick={handleDecrement}
-                            ariaLabel="Decrease quantity"
-                            Icon={Minus}
-                        />
-                        <span className={cls("text-base font-medium min-w-[2ch] text-center leading-[1]", shouldUseLightText ? "text-background" : "text-foreground")}>
-                            {quantity}
-                        </span>
-                        <QuantityButton
-                            onClick={handleIncrement}
-                            ariaLabel="Increase quantity"
-                            Icon={Plus}
-                        />
-                    </div>
-
-                    <Button
-                        {...getButtonProps(
-                            {
-                                text: product.price,
-                                props: product.priceButtonProps,
-                            },
-                            0,
-                            theme.defaultButtonVariant
-                        )}
+            <div className={cls("relative w-full h-full transition-transform duration-700 [transform-style:preserve-3d]", isFlipped ? "[transform:rotateY(180deg)]" : "")}>
+                {/* Front of the card */}
+                <div className={cls("absolute w-full h-full [backface-visibility:hidden] flex flex-col gap-4 p-4 rounded-theme-capped bg-card", shouldUseLightText ? "text-background" : "text-foreground")}>
+                    <ProductImage
+                        imageSrc={product.imageSrc}
+                        imageAlt={product.imageAlt || product.name}
+                        isFavorited={product.isFavorited}
+                        onFavoriteToggle={product.onFavorite}
+                        imageClassName={imageClassName}
                     />
+
+                    <div className="flex flex-col gap-3">
+                        <h3 className={cls("text-xl font-medium leading-[1.15] truncate", shouldUseLightText ? "text-background" : "text-foreground", cardNameClassName)}>
+                            {product.name}
+                        </h3>
+
+                        <div className={cls("flex items-center justify-between gap-4", quantityControlsClassName)}>
+                            <div className="flex items-center gap-2">
+                                <QuantityButton
+                                    onClick={handleDecrement}
+                                    ariaLabel="Decrease quantity"
+                                    Icon={Minus}
+                                />
+                                <span className={cls("text-base font-medium min-w-[2ch] text-center leading-[1]", shouldUseLightText ? "text-background" : "text-foreground")}>
+                                    {quantity}
+                                </span>
+                                <QuantityButton
+                                    onClick={handleIncrement}
+                                    ariaLabel="Increase quantity"
+                                    Icon={Plus}
+                                />
+                            </div>
+
+                            <Button
+                                {...getButtonProps(
+                                    {
+                                        text: product.price,
+                                        props: product.priceButtonProps,
+                                    },
+                                    0,
+                                    theme.defaultButtonVariant
+                                )}
+                            />
+                        </div>
+                    </div>
+                </div>
+
+                {/* Back of the card */}
+                <div className={cls("absolute w-full h-full [backface-visibility:hidden] [transform:rotateY(180deg)] flex flex-col justify-center items-center p-4 rounded-theme-capped bg-card", shouldUseLightText ? "text-background" : "text-foreground")}>
+                    <h4 className="text-xl font-medium mb-2">Ingredients</h4>
+                    <ul className="text-sm text-center list-disc list-inside px-2">
+                        {currentIngredients.split(', ').map((ingredient, i) => (
+                            <li key={i}>{ingredient.trim()}</li>
+                        ))}
+                    </ul>
                 </div>
             </div>
         </article>
