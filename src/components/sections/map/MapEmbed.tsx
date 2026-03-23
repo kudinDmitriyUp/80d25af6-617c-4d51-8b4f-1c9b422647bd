@@ -31,8 +31,8 @@ const MapEmbed: React.FC<MapEmbedProps> = ({
         <TextBox
           title={title}
           description={description}
-          titleClassName={textColorClass}
-          descriptionClassName={textColorClass}
+          titleClassName={cls(textColorClass, "text-center")}
+          descriptionClassName={cls(textColorClass, "text-center")}
           layout="default"
           className="mb-8"
         />
