@@ -7,6 +7,7 @@ import FaqDouble from '@/components/sections/faq/FaqDouble';
 import FeatureCardTwentyThree from '@/components/sections/feature/FeatureCardTwentyThree';
 import FooterBase from '@/components/sections/footer/FooterBase';
 import HeroSplitDoubleCarousel from '@/components/sections/hero/HeroSplitDoubleCarousel';
+import CalendlyEmbed from '@/components/sections/calendly/CalendlyEmbed';
 import MapEmbed from '@/components/sections/map/MapEmbed'; // Added MapEmbed import
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
@@ -49,8 +50,12 @@ export default function LandingPage() {
           id: "contact",
         },
         {
-          name: "Location", // Added new nav item for map
+          name: "Location",
           id: "location",
+        },
+        {
+          name: "Schedule",
+          id: "schedule",
         },
       ]}
       brandName="Sweet Delights Bakery"
@@ -334,6 +339,16 @@ export default function LandingPage() {
       title="Find Our Bakery"
       description="Visit us at our cozy bakery location. We're open Tuesday through Saturday, ready to serve you the freshest baked goods!"
       mapEmbedUrl="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2482.909618175024!2d-0.1277583!3d51.5073509!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604c7c7eb9343%3A0x4006c2a75902100!2sLondon%2C%20UK!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+      animationType="slide-up"
+    />
+  </div>
+
+  <div id="schedule" data-section="schedule">
+      <CalendlyEmbed
+      useInvertedBackground={false}
+      title="Schedule a Consultation"
+      description="Book a time with our team to discuss custom orders, catering, or any special requests for your next event."
+      calendlyUrl="https://calendly.com/your-username/30min" {/* Replace with your actual Calendly URL */}
       animationType="slide-up"
     />
   </div>
