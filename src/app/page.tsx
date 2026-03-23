@@ -191,29 +191,32 @@ export default function LandingPage() {
       textboxLayout="default"
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={false}
-      products={[
-        {
-          id: "artisan-sourdough",
-          name: "Artisan Sourdough",
-          price: "$7.50",
-          imageSrc: "https://pixabay.com/get/g6324b5a8356619ab0dde0a529e73b458bcbdf4007868d5de583355866c9418029fbaa7a3b379ab3521834eb754e84e3049c039da74243bc133500dc0aa87b6d5_1280.jpg?_wi=1",
-          imageAlt: "Crusty artisan sourdough bread",
-        },
-        {
-          id: "french-croissant",
-          name: "French Croissant",
-          price: "$3.25",
-          imageSrc: "https://pixabay.com/get/gcbfe44f425b8db28b1797afe2a841416822fe079cb23373728ec6e5af8bffb3087216cbb96c969dda380924cf806e94ccba0609061bbfdd5510525ceff49ad7e_1280.jpg?_wi=1",
-          imageAlt: "Golden flaky French croissant",
-        },
-        {
-          id: "chocolate-fudge-cake",
-          name: "Chocolate Fudge Cake",
-          price: "$45.00",
-          imageSrc: "https://pixabay.com/get/g53ff5ffe3056a6b565839bd6e2405739e6145e5552a73ba85bc2b6834a533c99b7bddd2735730ebf30ed360d48e49d80374dce388f75c9b0fa79bbf18c1d6952_1280.jpg?_wi=1",
-          imageAlt: "Rich chocolate fudge cake",
-        },
-      ]}
+          products={[
+            {
+              id: "artisan-sourdough",
+              name: "Artisan Sourdough",
+              price: "$7.50",
+              imageSrc: "https://pixabay.com/get/g6324b5a8356619ab0dde0a529e73b458bcbdf4007868d5de583355866c9418029fbaa7a3b379ab3521834eb754e84e3049c039da74243bc133500dc0aa87b6d5_1280.jpg?_wi=1",
+              imageAlt: "Crusty artisan sourdough bread",
+              ingredients: "Organic Wheat Flour, Water, Sourdough Starter (Flour, Water), Sea Salt.",
+            },
+            {
+              id: "french-croissant",
+              name: "French Croissant",
+              price: "$3.25",
+              imageSrc: "https://pixabay.com/get/gcbfe44f425b8db28b1797afe2a841416822fe079cb23373728ec6e5af8bffb3087216cbb96c969dda380924cf806e94ccba0609061bbfdd5510525ceff49ad7e_1280.jpg?_wi=1",
+              imageAlt: "Golden flaky French croissant",
+              ingredients: "Wheat Flour, Butter (Milk), Water, Sugar, Yeast, Salt, Milk Powder, Egg (for wash).",
+            },
+            {
+              id: "chocolate-fudge-cake",
+              name: "Chocolate Fudge Cake",
+              price: "$45.00",
+              imageSrc: "https://pixabay.com/get/g53ff5ffe3056a6b565839bd6e2405739e6145e5552a73ba85bc2b6834a533c99b7bddd2735730ebf30ed360d48e49d80374dce388f75c9b0fa79bbf18c1d6952_1280.jpg?_wi=1",
+              imageAlt: "Rich chocolate fudge cake",
+              ingredients: "Sugar, Wheat Flour, Cocoa Powder, Eggs, Butter (Milk), Milk, Baking Soda, Vanilla Extract, Salt, Dark Chocolate, Cream.",
+            },
+          ]}
       title="Our Delectable Offerings"
       description="Explore our delicious range of freshly baked goods, perfect for any occasion."
     />
