@@ -6,6 +6,7 @@ import FooterBase from '@/components/sections/footer/FooterBase';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import SplitAbout from '@/components/sections/about/SplitAbout';
 import TeamCardFive from '@/components/sections/team/TeamCardFive';
+import { Wheat, Leaf, CalendarDays, Cake } from 'lucide-react';
 
 export default function LandingPage() {
   return (
@@ -94,6 +95,7 @@ export default function LandingPage() {
 
   <div id="our-team" data-section="our-team">
       <TeamCardFive
+      animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={true}
       team={[
