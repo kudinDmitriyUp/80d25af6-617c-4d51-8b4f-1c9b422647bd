@@ -134,6 +134,30 @@ export default function LandingPage() {
     />
   </div>
 
+  <div id="hero-billboard" data-section="hero-billboard">
+      <HeroBillboard
+      title="Experience the Sweet Delights Difference"
+      description="From our oven to your table, every bite is a celebration of flavor and tradition. Discover why our customers keep coming back for more."
+      imageSrc="https://pixabay.com/get/g30c69ad0ed49ca07d87f02a57cc132f25ab7e9fc983b964a9d27a9a031cd45ad9b2c8a3f67d6bdc96cc1136ce30c6e0893a61921f04c5326ee9aa1cebff9f4d6_1280.jpg"
+      imageAlt="Delicious pastries and coffee"
+      buttons={[
+        {
+          text: "Shop Our Menu",
+          href: "/menu",
+        },
+        {
+          text: "Visit Us",
+          href: "/contact",
+        },
+      ]}
+      animationType="slide-up"
+      useInvertedBackground={false}
+      background={{
+        variant: "plain",
+      }}
+    />
+  </div>
+
   <div id="about" data-section="about">
       <TextAbout
       useInvertedBackground={false}
