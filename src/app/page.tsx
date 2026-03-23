@@ -348,7 +348,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Schedule a Consultation"
       description="Book a time with our team to discuss custom orders, catering, or any special requests for your next event."
-      calendlyUrl="https://calendly.com/your-username/30min" {/* Replace with your actual Calendly URL */}
+      calendlyUrl="https://calendly.com/your-username/30min"
       animationType="slide-up"
     />
   </div>
