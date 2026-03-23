@@ -82,7 +82,7 @@ export default function LandingPage() {
           imageAlt: "Fresh bread basket",
         },
         {
-          imageSrc: "https://pixabay.com/get/g30c69ad0ed49ca07d87f02a57cc132f25ab7e9fc983b964a9d27a9a031cd45ad9b2c8a3f67d6bdc96cc1136ce30c6e0893a61921f04c5326ee9aa1cebff9f4d6_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g30c69ad0ed49ca07d87f02a57cc132f25ab7e9fc983b964a9d27a9a031cd45ad9b2c8a3f67d6bdc96cc1136ce30c6e0893a61921f04c5326ee9aa1cebff9f4d6_1280.jpg?_wi=1",
           imageAlt: "Decorated birthday cake",
         },
         {
@@ -138,7 +138,7 @@ export default function LandingPage() {
       <HeroBillboard
       title="Experience the Sweet Delights Difference"
       description="From our oven to your table, every bite is a celebration of flavor and tradition. Discover why our customers keep coming back for more."
-      imageSrc="https://pixabay.com/get/g30c69ad0ed49ca07d87f02a57cc132f25ab7e9fc983b964a9d27a9a031cd45ad9b2c8a3f67d6bdc96cc1136ce30c6e0893a61921f04c5326ee9aa1cebff9f4d6_1280.jpg"
+      imageSrc="https://pixabay.com/get/g30c69ad0ed49ca07d87f02a57cc132f25ab7e9fc983b964a9d27a9a031cd45ad9b2c8a3f67d6bdc96cc1136ce30c6e0893a61921f04c5326ee9aa1cebff9f4d6_1280.jpg?_wi=2"
       imageAlt="Delicious pastries and coffee"
       buttons={[
         {
