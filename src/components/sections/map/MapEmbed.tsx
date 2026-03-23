@@ -1,8 +1,8 @@
 "use client";
 
 import { cls } from "@/lib/utils";
-import TextBox from "@/components/shared/TextBox";
-import AnimationContainer from "@/components/shared/AnimationContainer";
+import TextBox from "@/components/TextBox";
+import AnimationContainer from "@/components/sections/AnimationContainer";
 
 interface MapEmbedProps {
   title: string;
