@@ -5,6 +5,7 @@ import ReactLenis from "lenis/react";
 import FooterBase from '@/components/sections/footer/FooterBase';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import SplitAbout from '@/components/sections/about/SplitAbout';
+import { Wheat, Leaf, CalendarDays, Cake } from 'lucide-react';
 import TeamCardFive from '@/components/sections/team/TeamCardFive';
 
 export default function LandingPage() {
@@ -86,7 +87,7 @@ export default function LandingPage() {
           icon: Cake,
         },
       ]}
-      imageSrc="https://pixabay.com/get/gcdcc01fccba4d978a731241f67d7088d1aef41d8fce2f3014b53f2b2c5d5d871b27abe1ac0f8a94d97a5db39234b2ef8e0515518611b3a93281c4dccc9adf431_1280.jpg?_wi=2"
+      imageSrc="https://pixabay.com/get/gcdcc01fccba4d978a731241f67d7088d1aef41d8fce2f3014b53f2b2c5d5d871b27abe1ac0f8a94d97a5db39234b2ef8e0515518611b3a93281c4dccc9adf431_1280.jpg"
       imageAlt="Warm bread basket in a cozy bakery"
       mediaAnimation="slide-up"
     />
@@ -94,6 +95,7 @@ export default function LandingPage() {
 
   <div id="our-team" data-section="our-team">
       <TeamCardFive
+      animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={true}
       team={[
@@ -101,21 +103,21 @@ export default function LandingPage() {
           id: "1",
           name: "John Doe",
           role: "Head Baker",
-          imageSrc: "https://pixabay.com/get/g52562b2844ec7b7c698c1275f4bab5e7f7e382da404e980186fd572720ee7a62df33a57fd2822cd73fceb8f695b4b81d462290003c2383fce9160e3c8b2c3d2c_1280.jpg?_wi=3",
+          imageSrc: "https://pixabay.com/get/g52562b2844ec7b7c698c1275f4bab5e7f7e382da404e980186fd572720ee7a62df33a57fd2822cd73fceb8f695b4b81d462290003c2383fce9160e3c8b2c3d2c_1280.jpg",
           imageAlt: "Portrait of John Doe",
         },
         {
           id: "2",
           name: "Jane Smith",
           role: "Pastry Chef",
-          imageSrc: "https://pixabay.com/get/g7b8c9a4acebfcb2c366d286bf685411374826ea820a4cbce96f6ecd9a58aedee98b1b3bd6073721ea3437112bafcac91f4258c5e69caaa3386baae74d5c50214_1280.jpg?_wi=3",
+          imageSrc: "https://pixabay.com/get/g7b8c9a4acebfcb2c366d286bf685411374826ea820a4cbce96f6ecd9a58aedee98b1b3bd6073721ea3437112bafcac91f4258c5e69caaa3386baae74d5c50214_1280.jpg",
           imageAlt: "Portrait of Jane Smith",
         },
         {
           id: "3",
           name: "Chef Antoine",
           role: "Cake Artist",
-          imageSrc: "https://pixabay.com/get/g7529b60861d0cf901d3070380dcff44ebf6ef060ee2c62765549b9a2ef5d0067c5019f1d2ad5cd8b8598184241a074d905f46dc11d5652691b16580d197c9c3a_1280.jpg?_wi=2",
+          imageSrc: "https://pixabay.com/get/g7529b60861d0cf901d3070380dcff44ebf6ef060ee2c62765549b9a2ef5d0067c5019f1d2ad5cd8b8598184241a074d905f46dc11d5652691b16580d197c9c3a_1280.jpg",
           imageAlt: "Portrait of Chef Antoine",
         },
       ]}
