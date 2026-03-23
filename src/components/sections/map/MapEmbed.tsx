@@ -26,8 +26,8 @@ const MapEmbed: React.FC<MapEmbedProps> = ({
   const textColorClass = useInvertedBackground ? "text-background" : "text-foreground";
 
   return (
-    <section className={cls("relative w-full py-hero-page-padding", className)}>
-      <div className={cls("w-content-width mx-auto relative z-10", containerClassName)}>
+    <section className={cls("relative w-full", className)}>
+      <div className={cls("w-content-width mx-auto relative z-10 py-8", containerClassName)}>
         <TextBox
           title={title}
           description={description}
