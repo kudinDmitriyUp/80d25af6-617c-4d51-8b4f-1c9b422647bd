@@ -69,11 +69,11 @@ export default function LandingPage() {
           imageAlt: "Artisan bread and croissants",
         },
         {
-          imageSrc: "https://pixabay.com/get/g27bcce2f70fdbbb2139b8dfad161e0684408d1225578568a7e15cfb7179a3defda7bc8dd4501f916417813039bf8077d9ab3be981daa5e96931b8e7c911a1da2_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g27bcce2f70fdbbb2139b8dfad161e0684408d1225578568a7e15cfb7179a3defda7bc8dd4501f916417813039bf8077d9ab3be981daa5e96931b8e7c911a1da2_1280.jpg?_wi=1",
           imageAlt: "Assorted French macarons",
         },
         {
-          imageSrc: "https://pixabay.com/get/gcdcc01fccba4d978a731241f67d7088d1aef41d8fce2f3014b53f2b2c5d5d871b27abe1ac0f8a94d97a5db39234b2ef8e0515518611b3a93281c4dccc9adf431_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gcdcc01fccba4d978a731241f67d7088d1aef41d8fce2f3014b53f2b2c5d5d871b27abe1ac0f8a94d97a5db39234b2ef8e0515518611b3a93281c4dccc9adf431_1280.jpg?_wi=1",
           imageAlt: "Fresh bread basket",
         },
         {
@@ -81,7 +81,7 @@ export default function LandingPage() {
           imageAlt: "Decorated birthday cake",
         },
         {
-          imageSrc: "https://pixabay.com/get/g7529b60861d0cf901d3070380dcff44ebf6ef060ee2c62765549b9a2ef5d0067c5019f1d2ad5cd8b8598184241a074d905f46dc11d5652691b16580d197c9c3a_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g7529b60861d0cf901d3070380dcff44ebf6ef060ee2c62765549b9a2ef5d0067c5019f1d2ad5cd8b8598184241a074d905f46dc11d5652691b16580d197c9c3a_1280.jpg?_wi=1",
           imageAlt: "Chef decorating a cake",
         },
         {
@@ -91,7 +91,7 @@ export default function LandingPage() {
       ]}
       rightCarouselItems={[
         {
-          imageSrc: "https://pixabay.com/get/g1657fdfbbfe7bba7904580a0cd765ffe393aa1de675d6d2090c812579ad023d9cf667ef785e7b5c1d62204e6424f25d9d88ea043419075254a28b5ae1d55bfd2_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g1657fdfbbfe7bba7904580a0cd765ffe393aa1de675d6d2090c812579ad023d9cf667ef785e7b5c1d62204e6424f25d9d88ea043419075254a28b5ae1d55bfd2_1280.jpg?_wi=1",
           imageAlt: "Warm chocolate chip cookies",
         },
         {
@@ -111,7 +111,7 @@ export default function LandingPage() {
           imageAlt: "Wedding cake",
         },
         {
-          imageSrc: "https://pixabay.com/get/gc25a3eab3cca0d36a27164060ce1fa1aa3f3c76bfd66ff591e491ff5d46fa25c3e7e6a06a48126c354a71815a7c3c185d1b5316e676189be18c9dc69e81b57bb_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gc25a3eab3cca0d36a27164060ce1fa1aa3f3c76bfd66ff591e491ff5d46fa25c3e7e6a06a48126c354a71815a7c3c185d1b5316e676189be18c9dc69e81b57bb_1280.jpg?_wi=1",
           imageAlt: "Barista preparing coffee",
         },
       ]}
@@ -196,21 +196,21 @@ export default function LandingPage() {
           id: "artisan-sourdough",
           name: "Artisan Sourdough",
           price: "$7.50",
-          imageSrc: "https://pixabay.com/get/g6324b5a8356619ab0dde0a529e73b458bcbdf4007868d5de583355866c9418029fbaa7a3b379ab3521834eb754e84e3049c039da74243bc133500dc0aa87b6d5_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g6324b5a8356619ab0dde0a529e73b458bcbdf4007868d5de583355866c9418029fbaa7a3b379ab3521834eb754e84e3049c039da74243bc133500dc0aa87b6d5_1280.jpg?_wi=1",
           imageAlt: "Crusty artisan sourdough bread",
         },
         {
           id: "french-croissant",
           name: "French Croissant",
           price: "$3.25",
-          imageSrc: "https://pixabay.com/get/gcbfe44f425b8db28b1797afe2a841416822fe079cb23373728ec6e5af8bffb3087216cbb96c969dda380924cf806e94ccba0609061bbfdd5510525ceff49ad7e_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gcbfe44f425b8db28b1797afe2a841416822fe079cb23373728ec6e5af8bffb3087216cbb96c969dda380924cf806e94ccba0609061bbfdd5510525ceff49ad7e_1280.jpg?_wi=1",
           imageAlt: "Golden flaky French croissant",
         },
         {
           id: "chocolate-fudge-cake",
           name: "Chocolate Fudge Cake",
           price: "$45.00",
-          imageSrc: "https://pixabay.com/get/g53ff5ffe3056a6b565839bd6e2405739e6145e5552a73ba85bc2b6834a533c99b7bddd2735730ebf30ed360d48e49d80374dce388f75c9b0fa79bbf18c1d6952_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g53ff5ffe3056a6b565839bd6e2405739e6145e5552a73ba85bc2b6834a533c99b7bddd2735730ebf30ed360d48e49d80374dce388f75c9b0fa79bbf18c1d6952_1280.jpg?_wi=1",
           imageAlt: "Rich chocolate fudge cake",
         },
       ]}
@@ -230,7 +230,7 @@ export default function LandingPage() {
           name: "Sarah P.",
           role: "Local Resident",
           testimonial: "Sweet Delights Bakery makes the best sourdough I've ever tasted! It's always fresh, perfectly crusty, and the aroma fills my kitchen with joy. A true gem!",
-          imageSrc: "https://pixabay.com/get/g7b8c9a4acebfcb2c366d286bf685411374826ea820a4cbce96f6ecd9a58aedee98b1b3bd6073721ea3437112bafcac91f4258c5e69caaa3386baae74d5c50214_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g7b8c9a4acebfcb2c366d286bf685411374826ea820a4cbce96f6ecd9a58aedee98b1b3bd6073721ea3437112bafcac91f4258c5e69caaa3386baae74d5c50214_1280.jpg?_wi=1",
           imageAlt: "Sarah P.",
         },
         {
@@ -238,7 +238,7 @@ export default function LandingPage() {
           name: "Mark L.",
           role: "Event Planner",
           testimonial: "For all our corporate events, Sweet Delights is our go-to for pastries and custom cakes. The quality is exceptional, and their team is always a pleasure to work with.",
-          imageSrc: "https://pixabay.com/get/g52562b2844ec7b7c698c1275f4bab5e7f7e382da404e980186fd572720ee7a62df33a57fd2822cd73fceb8f695b4b81d462290003c2383fce9160e3c8b2c3d2c_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g52562b2844ec7b7c698c1275f4bab5e7f7e382da404e980186fd572720ee7a62df33a57fd2822cd73fceb8f695b4b81d462290003c2383fce9160e3c8b2c3d2c_1280.jpg?_wi=1",
           imageAlt: "Mark L.",
         },
         {
@@ -246,7 +246,7 @@ export default function LandingPage() {
           name: "Emily R.",
           role: "Coffee Shop Owner",
           testimonial: "My customers rave about the croissants from Sweet Delights. They're consistently perfect—flaky, buttery, and simply irresistible. Highly recommend!",
-          imageSrc: "https://pixabay.com/get/g696e9f7a1a9722b2d7d7382d5d0118f0a4ce0d4d5e50a59f38301f3210f7e35cbf09c0fc8e73573003c5e084de11670421bb356bbc3580578a13b77c7401663c_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g696e9f7a1a9722b2d7d7382d5d0118f0a4ce0d4d5e50a59f38301f3210f7e35cbf09c0fc8e73573003c5e084de11670421bb356bbc3580578a13b77c7401663c_1280.jpg?_wi=1",
           imageAlt: "Emily R.",
         },
         {
@@ -254,7 +254,7 @@ export default function LandingPage() {
           name: "David K.",
           role: "Food Blogger",
           testimonial: "I'm constantly searching for authentic baked goods, and Sweet Delights truly delivers. Their attention to detail and traditional methods shine through in every bite.",
-          imageSrc: "https://pixabay.com/get/gd8c825922888d12ca85f0f60a0ce31c9240da061759d4284fcc2fdd3f9440aa355a3f9a6be7474f9564a223aa9624377052e6d56e76a50e1864f0bd355dfc23c_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gd8c825922888d12ca85f0f60a0ce31c9240da061759d4284fcc2fdd3f9440aa355a3f9a6be7474f9564a223aa9624377052e6d56e76a50e1864f0bd355dfc23c_1280.jpg?_wi=1",
           imageAlt: "David K.",
         },
       ]}
@@ -304,7 +304,7 @@ export default function LandingPage() {
       tag="Get in Touch"
       title="We'd Love to Hear From You"
       description="Reach out for custom orders, catering inquiries, or any questions you may have about our delicious products. Visit our store or send us a message below!"
-      imageSrc="https://pixabay.com/get/g1fde154154bb9b6dcdb1fb621488945f792e1d98e53d871810f38fddc3367acd38c206d8f7d3cbcca84955610eeef95d71dd1d296e75d91d25a26fad6ffd4e95_1280.jpg"
+      imageSrc="https://pixabay.com/get/g1fde154154bb9b6dcdb1fb621488945f792e1d98e53d871810f38fddc3367acd38c206d8f7d3cbcca84955610eeef95d71dd1d296e75d91d25a26fad6ffd4e95_1280.jpg?_wi=1"
       imageAlt="Bakery interior with fresh goods"
       mediaAnimation="slide-up"
       mediaPosition="right"

@@ -82,7 +82,7 @@ export default function LandingPage() {
         rows: 5,
         required: true,
       }}
-      imageSrc="https://pixabay.com/get/g1fde154154bb9b6dcdb1fb621488945f792e1d98e53d871810f38fddc3367acd38c206d8f7d3cbcca84955610eeef95d71dd1d296e75d91d25a26fad6ffd4e95_1280.jpg"
+      imageSrc="https://pixabay.com/get/g1fde154154bb9b6dcdb1fb621488945f792e1d98e53d871810f38fddc3367acd38c206d8f7d3cbcca84955610eeef95d71dd1d296e75d91d25a26fad6ffd4e95_1280.jpg?_wi=2"
       imageAlt="Bakery storefront welcoming entrance"
       mediaAnimation="slide-up"
       mediaPosition="right"
