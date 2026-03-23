@@ -130,7 +130,7 @@ export default function LandingPage() {
           handle: "@sarahlovesbread",
           testimonial: "Absolutely divine sourdough, the best in town! The crust is perfect, and the crumb is so airy. A weekly must-have!",
           rating: 5,
-          imageSrc: "https://pixabay.com/get/g7b8c9a4acebfcb2c366d286bf685411374826ea820a4cbce96f6ecd9a58aedee98b1b3bd6073721ea3437112bafcac91f4258c5e69caaa3386baae74d5c50214_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g7b8c9a4acebfcb2c366d286bf685411374826ea820a4cbce96f6ecd9a58aedee98b1b3bd6073721ea3437112bafcac91f4258c5e69caaa3386baae74d5c50214_1280.jpg?_wi=2",
           imageAlt: "Smiling woman in a cafe",
         },
         {
@@ -139,7 +139,7 @@ export default function LandingPage() {
           handle: "@david_pastries",
           testimonial: "Their croissants remind me of Paris, truly flaky and buttery. You can taste the quality in every bite.",
           rating: 5,
-          imageSrc: "https://pixabay.com/get/g52562b2844ec7b7c698c1275f4bab5e7f7e382da404e980186fd572720ee7a62df33a57fd2822cd73fceb8f695b4b81d462290003c2383fce9160e3c8b2c3d2c_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g52562b2844ec7b7c698c1275f4bab5e7f7e382da404e980186fd572720ee7a62df33a57fd2822cd73fceb8f695b4b81d462290003c2383fce9160e3c8b2c3d2c_1280.jpg?_wi=2",
           imageAlt: "Smiling man in a bakery",
         },
         {
